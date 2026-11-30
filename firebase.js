@@ -1,0 +1,4 @@
+import {initializeApp} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js';
+import {getAuth,GoogleAuthProvider,signInWithPopup,signInAnonymously,onAuthStateChanged,signOut} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js';
+import {getFirestore,doc,getDoc,setDoc,collection,onSnapshot,runTransaction,deleteDoc} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js';
+const app=initializeApp({apiKey:'AIzaSyBoOlcMpbls7g5q7cI1FDXkuY0gg0aPNjs',authDomain:'poker-lab-fcbe5.firebaseapp.com',projectId:'poker-lab-fcbe5',appId:'1:480085499784:web:ed2a4ba154371b35a0243d'});const auth=getAuth(app),db=getFirestore(app);export {auth,db,GoogleAuthProvider,signInWithPopup,signInAnonymously,onAuthStateChanged,signOut,doc,getDoc,setDoc,collection,onSnapshot,runTransaction,deleteDoc};
