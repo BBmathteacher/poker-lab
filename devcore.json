@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "app": "Indian Poker",
+  "repository": "BBmathteacher/poker-lab",
+  "version": "未確認",
+  "stage": "開発中",
+  "publicUrl": "https://bbmathteacher.github.io/poker-lab/",
+  "updatedAt": "2026-12-09T14:30:00+09:00",
+  "features": [
+    {
+      "id": "landing",
+      "title": "トップ画面と体験（guest.html）",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "2026-12-01「unified landing and guest preview」。GitHub Pages「pages build and deployment」成功（run 47028152235, 2026-12-03, 8c5f00d）"
+    },
+    {
+      "id": "teacher",
+      "title": "教員画面（Google ログイン、クラス作成、グループ編成、座席・対戦管理、ゲーム設定）",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "teacher.html。GitHub Pages「pages build and deployment」成功（run 47028152235, 2026-12-03, 8c5f00d）"
+    },
+    {
+      "id": "student",
+      "title": "生徒画面（コードで参加）",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "student.html。GitHub Pages「pages build and deployment」成功（run 47028152235, 2026-12-03, 8c5f00d）"
+    },
+    {
+      "id": "class-delete",
+      "title": "確認付きのクラス削除（関連データの一括削除）",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "2026-12-01 のコミット。GitHub Pages「pages build and deployment」成功（run 47028152235, 2026-12-03, 8c5f00d）"
+    },
+    {
+      "id": "realtime-test",
+      "title": "リアルタイム接続テスト",
+      "implemented": true,
+      "verified": false,
+      "released": true,
+      "evidence": "teacher.html。GitHub Pages「pages build and deployment」成功（run 47028152235, 2026-12-03, 8c5f00d）"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "version",
+      "title": "バージョン表記の追加（現在は表記なし）",
+      "status": "未着手",
+      "priority": "中"
+    },
+    {
+      "id": "zip",
+      "title": "poker-lab-upload.zip（アップロード用アーカイブ）の要否確認",
+      "status": "未着手",
+      "priority": "低"
+    },
+    {
+      "id": "tests",
+      "title": "対戦の同時接続テスト（教室規模）",
+      "status": "未着手",
+      "priority": "中"
+    }
+  ],
+  "bugs": [],
+  "tests": {
+    "lastRunAt": null,
+    "passed": null,
+    "failed": null,
+    "skipped": null,
+    "source": "リポジトリに自動テストなし"
+  },
+  "deploy": {
+    "status": "success",
+    "at": "2026-12-03T03:30:59Z",
+    "url": "https://bbmathteacher.github.io/poker-lab/",
+    "source": "GitHub Pages run 47028152235"
+  },
+  "dependencies": [
+    {
+      "app": "BB Education",
+      "status": "implemented",
+      "kind": "ポータルからのリンク（2026-12-09 確認）"
+    },
+    {
+      "app": "BB Education",
+      "status": "planned",
+      "kind": "共通ログイン・共通名簿"
+    }
+  ],
+  "resources": {
+    "firebaseProject": "poker-lab-fcbe5",
+    "notes": "容量・読み書き回数は Dev Core の Resource Monitor で管理。未取得の値は null"
+  },
+  "handover": "HANDOVER.md"
+}
